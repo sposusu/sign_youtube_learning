@@ -1,5 +1,49 @@
 [
   {
+    "id": "P5BNhGmyiKY",
+    "title": "20261210 公視AI手語天氣報導｜東北季風及華南雲雨區影響 各地降雨",
+    "description": "今、明兩天東北季風影響，北部及東北部天氣偏涼，其他地區早晚亦涼；今日華南雲雨區東移影響，臺灣北部、東北部地區有短暫陣雨，金門及馬祖有短暫陣雨或雷雨。接著來看各地的詳細資料。\n\n\n詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw\n\n-\n由台灣公共電視新聞部製播，提供每日正確、即時的新聞內容及多元觀點。\n因網路播映權限制，完整版影片內容可能與電視版略有不同。\n\n■ 按讚【公視新聞網FB】https://www.facebook.com/pnnpts\n■ 訂閱【公視新聞網IG】https://www.instagram.com/pts.news/\n■ 追蹤【公視新聞網TG】https://t.me/PTS_TW_NEWS\n■ 點擊【公視新聞網】https://news.pts.org.tw\n\n#公視新聞 #即時新聞",
+    "publishedAt": "2026-12-10T01:37:58Z",
+    "thumbnail": "https://i.ytimg.com/vi/P5BNhGmyiKY/hqdefault.jpg",
+    "addedAt": "2026-12-10T07:00:05.023Z",
+    "processingStatus": {
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
+      "isNew": true,
+      "needsWhisperProcessing": true,
+      "needsClassification": true,
+      "whisperProcessed": false,
+      "processingError": "Command failed with code 1: /Users/rohan/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\nDeprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above\nWARNING: [youtube] P5BNhGmyiKY: Some web_safari client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nWARNING: [youtube] P5BNhGmyiKY: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nERROR: [youtube] P5BNhGmyiKY: The page needs to be reloaded.\n",
+      "errorAt": "2026-12-10T07:00:13.738Z"
+    },
+    "stats": {
+      "transcriptSegments": 0,
+      "signLanguageGroups": 0,
+      "hasSignLanguage": false
+    }
+  },
+  {
+    "id": "gqyJBp_F-EQ",
+    "title": "20261209 公視手語新聞 完整版｜劇場情境字幕 專為聾人 聽障者設計輔助觀賞",
+    "description": "詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw\n\n-\n由台灣公共電視新聞部製播，提供每日正確、即時的新聞內容及多元觀點。\n因網路播映權限制，完整版影片內容可能與電視版略有不同。\n\n■ 按讚【公視新聞網FB】https://www.facebook.com/pnnpts\n■ 訂閱【公視新聞網IG】https://www.instagram.com/pts.news/\n■ 追蹤【公視新聞網TG】https://t.me/PTS_TW_NEWS\n■ 點擊【公視新聞網】https://news.pts.org.tw\n\n#公視新聞 #即時新聞",
+    "publishedAt": "2026-12-09T09:40:01Z",
+    "thumbnail": "https://i.ytimg.com/vi/gqyJBp_F-EQ/hqdefault.jpg",
+    "addedAt": "2026-12-10T07:00:07.675Z",
+    "processingStatus": {
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
+      "isNew": true,
+      "needsWhisperProcessing": true,
+      "needsClassification": true,
+      "whisperProcessed": false,
+      "processingError": "Command failed with code 1: /Users/rohan/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\nDeprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above\nWARNING: [youtube] gqyJBp_F-EQ: Some web_safari client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nWARNING: [youtube] gqyJBp_F-EQ: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nERROR: [youtube] gqyJBp_F-EQ: The page needs to be reloaded.\n",
+      "errorAt": "2026-12-10T07:00:21.770Z"
+    },
+    "stats": {
+      "transcriptSegments": 0,
+      "signLanguageGroups": 0,
+      "hasSignLanguage": false
+    }
+  },
+  {
     "id": "jveer104wdY",
     "title": "20261209 公視AI手語天氣報導｜鋒面通過 降雨機率增加 天氣轉溼涼",
     "description": "今日鋒面通過及東北季風逐漸增強，北部及東北部氣溫下降；明日東北季風影響，北部及東北部天氣偏涼，其他地區早晚亦涼。接著來看各地的詳細資料。\n\n詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw\n\n-\n由台灣公共電視新聞部製播，提供每日正確、即時的新聞內容及多元觀點。\n因網路播映權限制，完整版影片內容可能與電視版略有不同。\n\n■ 按讚【公視新聞網FB】https://www.facebook.com/pnnpts\n■ 訂閱【公視新聞網IG】https://www.instagram.com/pts.news/\n■ 追蹤【公視新聞網TG】https://t.me/PTS_TW_NEWS\n■ 點擊【公視新聞網】https://news.pts.org.tw\n\n#公視新聞 #即時新聞",
@@ -7,13 +51,10 @@
     "thumbnail": "https://i.ytimg.com/vi/jveer104wdY/hqdefault.jpg",
     "addedAt": "2026-12-09T07:00:04.875Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
-      "isNew": true,
-      "needsWhisperProcessing": true,
-      "needsClassification": true,
-      "whisperProcessed": false,
-      "processingError": "Command failed with code 1: /Users/rohan/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\nDeprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above\nWARNING: [youtube] jveer104wdY: Some web_safari client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nWARNING: [youtube] jveer104wdY: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nERROR: [youtube] jveer104wdY: The page needs to be reloaded.\n",
-      "errorAt": "2026-12-09T07:00:13.670Z"
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
+      "isNew": false,
+      "needsWhisperProcessing": false,
+      "needsClassification": false
     },
     "stats": {
       "transcriptSegments": 0,
@@ -29,13 +70,10 @@
     "thumbnail": "https://i.ytimg.com/vi/dljAYZUjmNw/hqdefault.jpg",
     "addedAt": "2026-12-09T07:00:07.543Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
-      "isNew": true,
-      "needsWhisperProcessing": true,
-      "needsClassification": true,
-      "whisperProcessed": false,
-      "processingError": "Command failed with code 1: /Users/rohan/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\nDeprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above\nWARNING: [youtube] dljAYZUjmNw: Some web_safari client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nWARNING: [youtube] dljAYZUjmNw: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nERROR: [youtube] dljAYZUjmNw: The page needs to be reloaded.\n",
-      "errorAt": "2026-12-09T07:00:21.444Z"
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
+      "isNew": false,
+      "needsWhisperProcessing": false,
+      "needsClassification": false
     },
     "stats": {
       "transcriptSegments": 0,
@@ -51,7 +89,7 @@
     "thumbnail": "https://i.ytimg.com/vi/a7g_Yae3Qwk/hqdefault.jpg",
     "addedAt": "2026-12-08T07:00:04.533Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -70,7 +108,7 @@
     "thumbnail": "https://i.ytimg.com/vi/LLXzdqrH8-A/hqdefault.jpg",
     "addedAt": "2026-12-08T07:00:07.084Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -89,7 +127,7 @@
     "thumbnail": "https://i.ytimg.com/vi/UURa6qCTIQE/hqdefault.jpg",
     "addedAt": "2026-12-07T07:00:04.308Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -108,7 +146,7 @@
     "thumbnail": "https://i.ytimg.com/vi/TzOGCV2z878/hqdefault.jpg",
     "addedAt": "2026-12-07T07:00:09.605Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -127,7 +165,7 @@
     "thumbnail": "https://i.ytimg.com/vi/cjeMbbXIj3I/hqdefault.jpg",
     "addedAt": "2026-12-07T07:00:06.969Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -146,7 +184,7 @@
     "thumbnail": "https://i.ytimg.com/vi/J0PgjUv6uBM/hqdefault.jpg",
     "addedAt": "2026-12-04T07:00:04.766Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -165,7 +203,7 @@
     "thumbnail": "https://i.ytimg.com/vi/pHkPOKSP1WE/hqdefault.jpg",
     "addedAt": "2026-12-04T07:00:07.422Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -184,7 +222,7 @@
     "thumbnail": "https://i.ytimg.com/vi/SVYlcte-bo0/hqdefault.jpg",
     "addedAt": "2026-12-03T07:00:04.334Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -203,7 +241,7 @@
     "thumbnail": "https://i.ytimg.com/vi/Oy-GAJyeuUM/hqdefault.jpg",
     "addedAt": "2026-12-03T07:00:07.062Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -222,7 +260,7 @@
     "thumbnail": "https://i.ytimg.com/vi/bvlsXLXe_-k/hqdefault.jpg",
     "addedAt": "2026-12-02T07:00:04.036Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -241,7 +279,7 @@
     "thumbnail": "https://i.ytimg.com/vi/-ZixJpeR3_Y/hqdefault.jpg",
     "addedAt": "2026-12-02T07:00:06.180Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -260,7 +298,7 @@
     "thumbnail": "https://i.ytimg.com/vi/NTZuyNn7wKw/hqdefault.jpg",
     "addedAt": "2026-12-01T07:00:04.330Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -279,7 +317,7 @@
     "thumbnail": "https://i.ytimg.com/vi/0uAlFmTY_Y8/hqdefault.jpg",
     "addedAt": "2026-12-01T07:00:06.911Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -298,7 +336,7 @@
     "thumbnail": "https://i.ytimg.com/vi/86kK6mznx94/hqdefault.jpg",
     "addedAt": "2026-11-30T07:00:04.407Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -317,7 +355,7 @@
     "thumbnail": "https://i.ytimg.com/vi/fNfvbR5l9F4/hqdefault.jpg",
     "addedAt": "2026-11-30T07:00:07.001Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -336,7 +374,7 @@
     "thumbnail": "https://i.ytimg.com/vi/ERa-XDXLeqE/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:04.189Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -355,7 +393,7 @@
     "thumbnail": "https://i.ytimg.com/vi/n0O0jsNfXjM/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:06.774Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -374,7 +412,7 @@
     "thumbnail": "https://i.ytimg.com/vi/iM1qj7irNLk/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:09.404Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -393,7 +431,7 @@
     "thumbnail": "https://i.ytimg.com/vi/dtTlGMbHHZs/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:12.067Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -412,7 +450,7 @@
     "thumbnail": "https://i.ytimg.com/vi/oTes7apngPk/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:14.667Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -431,7 +469,7 @@
     "thumbnail": "https://i.ytimg.com/vi/DbbXolQLXcM/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:17.294Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -450,7 +488,7 @@
     "thumbnail": "https://i.ytimg.com/vi/K8XVrxzulDw/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:20.168Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -469,7 +507,7 @@
     "thumbnail": "https://i.ytimg.com/vi/s2JyglPDMaU/hqdefault.jpg",
     "addedAt": "2026-11-27T07:00:23.034Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -488,7 +526,7 @@
     "thumbnail": "https://i.ytimg.com/vi/sngDhd235xM/hqdefault.jpg",
     "addedAt": "2026-11-26T07:00:04.153Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -507,7 +545,7 @@
     "thumbnail": "https://i.ytimg.com/vi/daWog7yWgXk/hqdefault.jpg",
     "addedAt": "2026-11-26T07:00:06.817Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -526,7 +564,7 @@
     "thumbnail": "https://i.ytimg.com/vi/X6RWt809gcU/hqdefault.jpg",
     "addedAt": "2026-11-25T07:00:04.976Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -545,7 +583,7 @@
     "thumbnail": "https://i.ytimg.com/vi/8xh218OXF2o/hqdefault.jpg",
     "addedAt": "2026-11-25T07:00:07.528Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -564,7 +602,7 @@
     "thumbnail": "https://i.ytimg.com/vi/Bs4ANzE7PFA/hqdefault.jpg",
     "addedAt": "2026-11-25T07:00:10.253Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -583,7 +621,7 @@
     "thumbnail": "https://i.ytimg.com/vi/f4lpaHJ-pSk/hqdefault.jpg",
     "addedAt": "2026-11-24T07:00:05.111Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -602,7 +640,7 @@
     "thumbnail": "https://i.ytimg.com/vi/Dd0L-j2yQ-8/hqdefault.jpg",
     "addedAt": "2026-11-23T07:00:06.201Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -621,7 +659,7 @@
     "thumbnail": "https://i.ytimg.com/vi/kI4fC-R_jUA/hqdefault.jpg",
     "addedAt": "2026-11-23T07:00:08.953Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -640,7 +678,7 @@
     "thumbnail": "https://i.ytimg.com/vi/Zsadyvq17No/hqdefault.jpg",
     "addedAt": "2026-11-20T07:00:05.486Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -659,7 +697,7 @@
     "thumbnail": "https://i.ytimg.com/vi/YHp65YX1sho/hqdefault.jpg",
     "addedAt": "2026-11-20T07:00:08.101Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -678,7 +716,7 @@
     "thumbnail": "https://i.ytimg.com/vi/2a1QcjHQuz8/hqdefault.jpg",
     "addedAt": "2026-11-19T07:00:05.522Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -697,7 +735,7 @@
     "thumbnail": "https://i.ytimg.com/vi/UfiuNFrbG9M/hqdefault.jpg",
     "addedAt": "2026-11-18T07:00:05.104Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -716,7 +754,7 @@
     "thumbnail": "https://i.ytimg.com/vi/pRQ3EA29ibM/hqdefault.jpg",
     "addedAt": "2026-11-18T07:00:07.828Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -735,7 +773,7 @@
     "thumbnail": "https://i.ytimg.com/vi/7RUhaz73yLU/hqdefault.jpg",
     "addedAt": "2026-11-17T07:00:04.648Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -754,7 +792,7 @@
     "thumbnail": "https://i.ytimg.com/vi/ahmJZe9_0_8/hqdefault.jpg",
     "addedAt": "2026-11-17T07:00:07.166Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -773,7 +811,7 @@
     "thumbnail": "https://i.ytimg.com/vi/1-YkWk6pQIo/hqdefault.jpg",
     "addedAt": "2026-11-16T07:00:04.480Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -792,7 +830,7 @@
     "thumbnail": "https://i.ytimg.com/vi/qbc0oxvryBU/hqdefault.jpg",
     "addedAt": "2026-11-16T07:00:07.101Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -811,7 +849,7 @@
     "thumbnail": "https://i.ytimg.com/vi/eR2GcV6FV4k/hqdefault.jpg",
     "addedAt": "2026-11-13T07:00:04.845Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -830,7 +868,7 @@
     "thumbnail": "https://i.ytimg.com/vi/-PyY3TEdD4g/hqdefault.jpg",
     "addedAt": "2026-11-13T07:00:07.797Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -849,7 +887,7 @@
     "thumbnail": "https://i.ytimg.com/vi/80kFb7yth2E/hqdefault.jpg",
     "addedAt": "2026-11-12T07:00:05.918Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -868,7 +906,7 @@
     "thumbnail": "https://i.ytimg.com/vi/szwMqwWUzrk/hqdefault.jpg",
     "addedAt": "2026-11-12T07:00:08.573Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -887,7 +925,7 @@
     "thumbnail": "https://i.ytimg.com/vi/sE47JLxHsMo/hqdefault.jpg",
     "addedAt": "2026-11-11T07:00:05.063Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
@@ -906,45 +944,7 @@
     "thumbnail": "https://i.ytimg.com/vi/OLX35-Pu0H4/hqdefault.jpg",
     "addedAt": "2026-11-10T07:00:04.952Z",
     "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
-      "isNew": false,
-      "needsWhisperProcessing": false,
-      "needsClassification": false
-    },
-    "stats": {
-      "transcriptSegments": 0,
-      "signLanguageGroups": 0,
-      "hasSignLanguage": false
-    }
-  },
-  {
-    "id": "ag0ZiZG_Vn8",
-    "title": "20261109 公視AI手語天氣報導 ｜入秋最有感東北季風 北宜氣溫溜滑梯留意較大雨勢",
-    "description": "今、明兩天東北季風影響，北部、東北部及東部天氣明顯偏涼，其他地區早晚亦涼；今日大臺北及臺灣東北部地區有短暫雨，並有局部較大雨勢發生的機率。接著來看各地的詳細資料。\n\n\n詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw\n\n-\n由台灣公共電視新聞部製播，提供每日正確、即時的新聞內容及多元觀點。\n因網路播映權限制，完整版影片內容可能與電視版略有不同。\n\n■ 按讚【公視新聞網FB】https://www.facebook.com/pnnpts\n■ 訂閱【公視新聞網IG】https://www.instagram.com/pts.news/\n■ 追蹤【公視新聞網TG】https://t.me/PTS_TW_NEWS\n■ 點擊【公視新聞網】https://news.pts.org.tw\n\n#公視新聞 #即時新聞",
-    "publishedAt": "2026-11-09T01:46:51Z",
-    "thumbnail": "https://i.ytimg.com/vi/ag0ZiZG_Vn8/hqdefault.jpg",
-    "addedAt": "2026-11-09T07:00:05.308Z",
-    "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
-      "isNew": false,
-      "needsWhisperProcessing": false,
-      "needsClassification": false
-    },
-    "stats": {
-      "transcriptSegments": 0,
-      "signLanguageGroups": 0,
-      "hasSignLanguage": false
-    }
-  },
-  {
-    "id": "S91wDgdHoWY",
-    "title": "20261106 公視手語新聞 完整版｜美研究＂肥胖悖論＂ BMI與死亡關聯關鍵在肌肉量",
-    "description": "詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw\n\n-\n由台灣公共電視新聞部製播，提供每日正確、即時的新聞內容及多元觀點。\n因網路播映權限制，完整版影片內容可能與電視版略有不同。\n\n■ 按讚【公視新聞網FB】https://www.facebook.com/pnnpts\n■ 訂閱【公視新聞網IG】https://www.instagram.com/pts.news/\n■ 追蹤【公視新聞網TG】https://t.me/PTS_TW_NEWS\n■ 點擊【公視新聞網】https://news.pts.org.tw\n\n#公視新聞 #即時新聞",
-    "publishedAt": "2026-11-06T09:36:15Z",
-    "thumbnail": "https://i.ytimg.com/vi/S91wDgdHoWY/hqdefault.jpg",
-    "addedAt": "2026-11-09T07:00:07.965Z",
-    "processingStatus": {
-      "lastUpdated": "2026-12-09T07:00:09.547Z",
+      "lastUpdated": "2026-12-10T07:00:09.678Z",
       "isNew": false,
       "needsWhisperProcessing": false,
       "needsClassification": false
